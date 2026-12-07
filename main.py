@@ -85,7 +85,9 @@ def C(pos,legal):
  nm=lambda s:"abcdefgh"[((s&3)<<1)|(s>>2&1)]+str((s>>2)+1)
  tx=lambda mj:"".join(nm(s)for s in mj[0])
  if len(mv)==1:return tx(mv[0])if tx(mv[0])in legal else legal[0]
- T.clear();N[0]=0;np=sum(1 for c in b if c!=".")
+ T.clear();N[0]=0
+ if cp:mv.sort(key=lambda mj:-sum(V[b[m]]for m in mj[1]))
+ np=sum(1 for c in b if c!=".")
  L[0]=20000 if np<=10 else 12000
  mx=11 if np<=8 else 9 if np<=14 else 8;bst=mv[0]
  for dp in(3,5,7,9,11):
