@@ -6,7 +6,7 @@
 
 Entry for make.fun's [The strongest checkers engine in 4 KB of Python](https://make.fun/bounty/tiny-checkers-01-run-20261201).
 
-`main.py` (3,518 bytes, Python 3.13, standard library only) is the whole
+`main.py` (3,501 bytes, Python 3.13, standard library only) is the whole
 engine: full English-draughts move generation (forced captures, multi-jumps,
 crowning ends the move), negamax alpha-beta search with iterative deepening
 under a fixed node budget (never a clock, so replays match), a transposition
